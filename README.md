@@ -1,30 +1,35 @@
-# e11: Remote Play
+# e11 Remote Play
 
 *Made by e11hours AI Studio, vibe-coded by Claude.*
 
-Play your PS5 or PS4 on your Mac, at home or away, with a controller.
+Play your PS5 or PS4 on your Mac, at home or away, with a controller or mouse and keyboard.
 
-## Play GTA VI on your Mac
+**[www.e11hours.com/remote-play](https://www.e11hours.com/remote-play)** · Get it on the Mac App Store · [Privacy policy](PRIVACY.md)
 
-GTA VI is out on PS5, and there's no Mac version. With e11: Remote Play you can play your own
-copy on your Mac: stream it from your PS5 at home or away, with a PS5 controller or mouse and
-keyboard (GTA-style keys and mouse aim built in).
-
-- **Pro Motion frame generation:** 60 fps from the PS5 becomes up to 120 fps on ProMotion displays
-- **MetalFX upscaling:** a sharper picture at your Mac's full screen resolution
-- **Lag guard:** quality steps back the moment it could add lag
-
-You need a PS5, your copy of the game, and a good network connection.
+![Your PS5, now on your Mac](screenshots/01-Main.jpg)
 
 ## Features
 
-- Metal and MetalFX upscaling, Neural Engine upscaling and Pro Motion frame generation
-- Colour grades, including the "Game" look
-- 1080p streaming by default
-- Simple setup for linking a console and signing in to PSN
-- Screenshots, mouse aim and Mac controller fixes
+- **1440p with Apple MetalFX:** the PS5 sends 1080p, your Mac's GPU upscales every frame
+- **HDR and a steady 60 fps**
+- **Zero-lag controller:** DualSense with haptics and adaptive triggers, Xbox and other pads, or mouse and keyboard with mouse aim
+- **Sound your way:** play on several speakers at once, each with its own volume
+- **Play from anywhere:** home Wi-Fi, or over the internet through PlayStation Network
+- Screenshots in one click, picture looks, and simple console linking
 
-Get the app on the Mac App Store. This repository is the source code.
+You need a PS5 or PS4, your own games, and a good network connection.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![1440p with MetalFX](screenshots/02-MetalFX.jpg) | ![HDR and smooth 60 fps](screenshots/03-HDR.jpg) |
+| ![Zero-lag controller](screenshots/04-Controller.jpg) | ![Open worlds, sharper on your Mac](screenshots/05-Leonida.jpg) |
+| ![Match night](screenshots/06-MatchNight.jpg) | ![Race the city](screenshots/07-Race.jpg) |
+| ![Every shot lands](screenshots/08-Shooter.jpg) | ![Any controller](screenshots/09-AnyController.jpg) |
+| ![Play from anywhere](screenshots/10-Anywhere.jpg) | |
+
+More at **[www.e11hours.com/remote-play](https://www.e11hours.com/remote-play)**. This repository is the source code.
 
 ## Building
 
